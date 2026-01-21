@@ -1,10 +1,10 @@
 # Lightweight Implicit Neural Network for Binaural Audio Synthesis
-> **Status:** ✅ Accepted by **ICASSP 2026**.  
+> **Status:** ✅ Accepted by **IEEE ICASSP 2026**.  
 > We are preparing the open-source release of **code, trained models, and data preparation scripts**.
 
 ## Overview
 This repository hosts the official implementation for:
-- **Paper:** Lightweight Implicit Neural Network for Binaural Audio Synthesis <ICASSP, 2026>
+- **Paper:** Lightweight Implicit Neural Network for Binaural Audio Synthesis, **IEEE ICASSP 2026**
 - **Authors:** Xikun Lu, Fang Liu, Weizhi Shi, Jinqiu Sang (✉ corresponding)
 
 We plan to open-source:
@@ -17,7 +17,7 @@ We plan to open-source:
 ## 🎧 Audio Demo (GitHub Pages)
 
 > **Please wear headphones.**  
-We host interactive audio samples (mono input, ground-truth, and multiple baselines vs. **LINN**) on a separate web page:
+We host interactive audio samples (mono input, ground-truth, and multiple baselines vs. **Lite-INN**) on a separate web page:
 
 👉 **Demo page:** https://luxikun669.github.io/Lite-INN/  
 
@@ -27,7 +27,7 @@ We host interactive audio samples (mono input, ground-truth, and multiple baseli
 
 
 ## 🔥 News
-- **2026-1-18:** Paper accepted by **ICASSP 2026**.
+- **2026-1-18:** Paper accepted by **IEEE ICASSP 2026**.
 
 ## 📌 Citation
 
@@ -39,5 +39,3 @@ If you find this work useful, please cite:
   journal={arXiv preprint arXiv:2509.14069},
   year={2025}
 }
-
-
